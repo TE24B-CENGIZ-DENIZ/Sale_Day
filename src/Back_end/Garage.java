@@ -10,4 +10,9 @@ public class Garage extends Property{
 
     }
 
+    @Override
+    public int set_in_order() {
+        return super.set_in_order();
+    }
+
 }

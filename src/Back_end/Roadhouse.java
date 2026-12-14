@@ -5,4 +5,9 @@ public class Roadhouse extends Property {
             super(name, rooms, bedrooms, kitchen, toilet, price);
     }
 
+    @Override
+    public int set_in_order() {
+        return super.set_in_order();
+    }
+
 }

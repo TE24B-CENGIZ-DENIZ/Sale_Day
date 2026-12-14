@@ -7,6 +7,7 @@ public abstract class Property {
     protected int kitchen; 
     protected int toilet; 
     protected int price; 
+    protected  int order_id;
 
     public Property(String name,int rooms,int bedrooms,int kitchen, int toilet, int price){
         this.name = name;
@@ -15,7 +16,11 @@ public abstract class Property {
         this.kitchen = kitchen;
         this.toilet = toilet;
         this.price = price;
-
+        
     }
-
+    
+    
+    public int set_in_order(){
+        return ++order_id;
+    }
 }
